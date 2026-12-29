@@ -63,9 +63,9 @@ button {
       font-size: 2.5rem;
     }
     margin-top: 2rem;
-    gap: 2rem;
+    gap: 1rem;
     display: flex;
-    flex-wrap: wrap-reverse;
+    flex-direction: row;
     justify-content: space-around;
     align-items: center;
     img {
@@ -385,7 +385,7 @@ header ul li::after {
   }
 }
 .song-box:hover{
-  filter: drop-shadow(0px 0px 20px var(--color-orange));
+  filter: drop-shadow(10px 14px 14px #b84e10a6);
 }
 #Song{
   margin-top: 3rem;
@@ -403,4 +403,9 @@ header ul li::after {
   flex-wrap: wrap;
   /* width: 100%; */
   margin: 0 auto;
+}
+@media screen and (max-width:760px) {
+  .header-singers-p{
+    flex-wrap: wrap-reverse !important;
+  }
 }
